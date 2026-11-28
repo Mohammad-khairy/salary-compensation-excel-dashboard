@@ -19,6 +19,13 @@ Headline numbers for the full company:
 - **500** employees across **7** locations
 - **21** job titles in **7** departments
 
+## At a glance
+
+<div align="center">
+  <img src="insights.svg" alt="Headline metrics and chart" width="100%"/>
+</div>
+
+
 ## The dashboard
 
 The dashboard is a single Excel sheet arranged as a KPI strip on top, a 3x3 chart grid in the middle, a job-title league table down the right edge, and the slicer panel on the left.

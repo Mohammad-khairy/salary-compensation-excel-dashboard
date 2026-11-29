@@ -2,8 +2,10 @@
 
 ![Salary & Compensation Analytics](header.svg)
 
-![Excel](https://img.shields.io/badge/Excel-dashboard-217346?logo=microsoft-excel&logoColor=white)
-![Pivot Tables](https://img.shields.io/badge/Pivot%20Tables%20%2B%20Slicers-interactive-0b3b26)
+![Microsoft Excel](https://img.shields.io/badge/Microsoft%20Excel-dashboard-217346?logo=microsoft-excel&logoColor=white)
+![Power Query](https://img.shields.io/badge/Power%20Query-data%20prep-0b3b26)
+![Pivot Table](https://img.shields.io/badge/Pivot%20Table%20%2B%20Slicers-interactive-0b3b26)
+![DAX](https://img.shields.io/badge/DAX-measures-10b981)
 ![Status](https://img.shields.io/badge/status-complete-10b981)
 
 ## The project
@@ -70,7 +72,7 @@ The dashboard is built to be interrogated. Two examples from the walkthrough vid
 
 ## Tools and techniques
 
-- **Excel** - Pivot Tables, Pivot Charts and slicers on a cleaned 500-row HR roster
+- **Microsoft Excel** - Pivot Table, Pivot Charts and slicers on a 500-row HR roster cleaned and shaped in **Power Query**, with **DAX** measures for the KPIs
 - Data preparation: type cleanup, education and department grouping, min/max salary bands per role
 - Dashboard layout: KPI cards, a synchronized chart grid and a five-slicer control panel
 
